@@ -1,11 +1,19 @@
-import React from 'react'
+import Header from "./components/Header";
+import About from "./components/About";
+import Footer from "./components/Footer";
+import ProductCard from "./components/ProductCard";
 
-const App = () => {
+function App() {
   return (
     <div>
-      <h1>Hello Jii</h1>
+      <Header />
+      <About />
+      <ProductCard />
+      <ProductCard />
+      <ProductCard />
+      <Footer />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
