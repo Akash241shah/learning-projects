@@ -1,0 +1,240 @@
+
+/* =========================
+   Dashboard container
+========================= */
+
+.dashboard {
+    min-height: 100vh;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   Dashboard header
+========================= */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.dashboard-header p {
+    color: #777;
+    font-size: 15px;
+}
+
+
+/* =========================
+   Saved jobs counter
+========================= */
+
+.saved-counter {
+    background-color: white;
+    color: black;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+
+/* =========================
+   Dashboard controls
+========================= */
+
+.dashboard-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   Search bar
+========================= */
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 0 15px;
+    color: #777;
+}
+
+.search-container .search-input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: none;
+    padding: 14px 0;
+    outline: none;
+    background-color: transparent;
+    font-size: 16px;
+    color: #111;
+}
+
+.search-container:focus-within {
+    outline: 2px solid #777;
+    outline-offset: 2px;
+}
+
+.clear-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #777;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.clear-btn:hover {
+    color: black;
+}
+
+
+/* =========================
+   Filter buttons
+========================= */
+
+.filter-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.filter-buttons button {
+    padding: 10px 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.filter-buttons button:hover {
+    background-color: #e5e5e5;
+}
+
+.filter-buttons button.active {
+    background-color: black;
+    color: white;
+    border-color: black;
+}
+
+
+/* =========================
+   Results count
+========================= */
+
+.results-count {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   Empty state
+========================= */
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px 20px;
+    background-color: white;
+    border-radius: 20px;
+}
+
+.empty-state svg {
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.empty-state h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.empty-state p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.empty-state button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.empty-state button:hover {
+    background-color: #333;
+}
+
+
+/* =========================
+   Tablet screens
+========================= */
+
+@media (max-width: 1024px) {
+
+    .dashboard {
+        padding: 20px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* =========================
+   Mobile screens
+========================= */
+
+@media (max-width: 768px) {
+
+    .dashboard {
+        padding: 15px;
+    }
+
+    .dashboard-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .dashboard-header h1 {
+        font-size: 24px;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+    }
+
+    .filter-buttons button {
+        flex: 1;
+    }
+
+}

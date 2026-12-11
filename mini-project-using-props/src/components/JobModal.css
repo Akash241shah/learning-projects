@@ -1,0 +1,136 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+  padding: 20px;
+}
+.job-modal {
+  background-color: white;
+  color: #111;
+  width: 100%;
+  max-width: 450px;
+  padding: 25px;
+  border-radius: 20px;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.modal-header h2 {
+  font-size: 22px;
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  color: #777;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-close:hover {
+  color: black;
+}
+.modal-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  border: 1px solid #eee;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.job-modal h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+
+.modal-company {
+  color: #777;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.modal-details {
+  background-color: #f5f5f5;
+  padding: 18px;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal-details p {
+  font-size: 14px;
+  color: #333;
+}
+
+.modal-note {
+  font-size: 13px;
+  color: #777;
+  margin: 20px 0;
+}
+.modal-btn {
+  width: 100%;
+  padding: 13px;
+
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.modal-btn:hover {
+  background-color: #333;
+}
+
+.modal-btn:active {
+  transform: scale(0.98);
+}
+@keyframes modalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.job-modal {
+  animation: modalAppear 0.25s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .job-modal {
+    animation: none;
+  }
+}

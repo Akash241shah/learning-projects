@@ -1,0 +1,129 @@
+.card {
+    width: 100%;
+    max-width: 340px;
+    min-height: 390px;
+    box-sizing: border-box;
+
+    background-color: white;
+    border-radius: 25px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: contain;
+  border: 1px solid #ddd;
+  padding: 5px;
+}
+.save-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  line-height: 1 ;
+
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+
+  background-color: #ffffff;
+  color: #666;
+
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.save-btn:hover {
+  background-color: #111;
+  color: white;
+  border-color: #111;
+}
+
+.save-btn:active {
+  transform: scale(0.95);
+}
+
+.save-btn:focus-visible {
+  outline: 2px solid #555;
+  outline-offset: 3px;
+}
+
+.middle{
+    margin-top: 25px;
+    
+}
+.middle h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.middle h3 span {
+  font-size: 11px;
+  font-weight: 400;
+  color: #888;
+  margin-left: 5px;
+}
+.middle h2 {
+  font-size: 21px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.tags {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.tags span {
+  background-color: #eeeeee;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.bottom {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+}
+
+.bottom h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.bottom p {
+  font-size: 12px;
+  color: #777;
+  margin-top: 4px;
+}
+.bottom button {
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-size: 12px;
+  cursor: pointer;
+}
+.bottom button:hover {
+  background-color: #333;
+}
