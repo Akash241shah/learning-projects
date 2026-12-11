@@ -6,6 +6,15 @@ Vite, and CSS. This project demonstrates fundamental
 React concepts through an interactive job browsing
 experience.
 
+
+## Live Demo
+
+[View Live Job Dashboard](https://job-dashboard-delta-eosin.vercel.app/)
+
+Deployed on Vercel with automatic GitHub integration.
+
+
+
 ## Features
 
 - Browse job listings from sample companies.
@@ -45,9 +54,6 @@ experience.
 - Controlled inputs
 - Array mapping and filtering
 - Error handling
-
-## Project Structure
-
 
 ## Project Structure
 
